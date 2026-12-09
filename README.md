@@ -32,6 +32,7 @@ Model 3:  dx/dτ = x(1 − x/k) − on(τ) c x y/(1 + x)
 In Model 3, `on(τ)` is 1 during the salmon run and 0 otherwise, and c = 1/w₀ scales the feeding so that averaging over a year at today's window gives back Model 2 exactly.
 
 | Symbol | Meaning | Brooks value |
+|---|---|---|
 | Γ | Bear response speed (lifespan relative to breeding) | 0.2 |
 | m | How well well-fed bears breed | 3 |
 | k | River size (salmon carrying capacity, scaled) | 0.75 |
