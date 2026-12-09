@@ -77,6 +77,7 @@ The Model 3 bifurcation sweep and the ensembles run many long simulations, so th
 
 ## Design notes
 
+- **Explore interactively, then snapshot.** We used interactive plots (Manipulate) to investigate how each model behaves as the parameters change, then picked out the key cases as fixed figures for the notebook.
 - **Yearly snapshots, not continuous lines.** Model 3's continuous solution blurs into thick bands from the within-year feeding cycle. Plotting one point per year (the Poincaré map) shows the long-term trend clearly.
 - **Multipliers instead of eigenvalues.** Without fixed points, a yearly state is stable when the yearly map's multipliers are below 1 (not eigenvalues below 0). The bear multiplier crosses 1 exactly at the 78-day tipping point.
 - **Step size capped at T/20.** The feeding switch turns on and off each year, so the solver step is limited to stop it stepping over a season.
