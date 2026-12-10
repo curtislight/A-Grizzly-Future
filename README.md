@@ -54,20 +54,31 @@ All plots are in the notebook.
 
 ## Project structure
 
-| File | Contents |
-|---|---|
-| `A_Grizzly_Future.nb` | The full Mathematica notebook |
+```
+A_Grizzly_Future.nb                     Full notebook: every model in one file
+notebooks/
+├── A_Grizzly_Future_1_Model1.nb        Model 1: Baseline
+├── A_Grizzly_Future_2_Model2.nb        Model 2: Bears get full
+├── A_Grizzly_Future_3_Model3.nb        Model 3: Shrinking seasons
+├── A_Grizzly_Future_4_Brooks2050.nb    Brooks River in 2050: future scenarios
+└── A_Grizzly_Future_5_Sensitivity.nb   Sensitivity and ensembles
+README.md
+```
 
-Notebook sections:
+`A_Grizzly_Future.nb` holds everything. The `notebooks/` folder splits the same work into one notebook per part, so each can be opened and run on its own. Each split notebook starts with a Setup section that copies, unchanged, the shared definitions it needs from the full notebook (colours, plot helpers and model functions).
+
+Sections of the full notebook:
 
 | Sections | Contents |
 |---|---|
-| 1–9 | Setup: colours, plot helpers, shared functions |
-| 10–13 | Model 1: Baseline |
-| 14–19 | Model 2: Bears get full |
-| 20–25 | Model 3: Shrinking seasons |
-| 26 | Brooks River in 2050: future scenarios |
-| 27–29 | Sensitivity and ensembles |
+| 1–8 | Setup: governing system, scaling, nullclines, fixed points, colours and plot helpers |
+| 9–13 | Model 1: Baseline |
+| 14–20 | Model 2: Bears get full |
+| 21–27 | Model 3: Shrinking seasons |
+| 28–29 | Brooks River in 2050: future scenarios |
+| 30–33 | Sensitivity and ensembles |
+
+Every model has an "Interactive Phase Space and Time Evolution" section (12, 19 and 26), and the 2050 and sensitivity parts end with their own interactive section (29 and 33).
 
 ## Running it
 
