@@ -53,6 +53,7 @@ All plots are in the notebook.
 - **Ensembles.** In 100 plausible worlds with each parameter varied by up to ±10%, bears survive the 80-day scenario in the long run in 67% of worlds, and the 70-day scenario in only 5%.
 
 ## Project structure
+For readability and ease of computation, we have broken the full study into smaller notebooks, one per model plus the 2050 scenarios and sensitivity analysis, in the `Notebooks/` folder. Each one runs on its own. `A_Grizzly_Future.nb` is the master notebook containing the full study in one file.
 
 ```
 A_Grizzly_Future.nb                   Full notebook: every model in one file
@@ -65,7 +66,7 @@ Notebooks/
 README.md
 ```
 
-`A_Grizzly_Future.nb` holds everything. The `Notebooks/` folder splits the same work into one notebook per part, so each can be opened and run on its own. Each split notebook starts with a Setup section (section 1) that copies, unchanged, the shared definitions it needs from the full notebook (colours, plot helpers and model functions), and its sections are numbered from 1.
+Each split notebook starts with a Setup section (section 1) that copies, unchanged, the shared definitions it needs from the full notebook (colours, plot helpers and model functions), and its sections are numbered from 1.
 
 Sections of the full notebook:
 
