@@ -55,17 +55,17 @@ All plots are in the notebook.
 ## Project structure
 
 ```
-A_Grizzly_Future.nb                     Full notebook: every model in one file
-notebooks/
-├── A_Grizzly_Future_1_Model1.nb        Model 1: Baseline
-├── A_Grizzly_Future_2_Model2.nb        Model 2: Bears get full
-├── A_Grizzly_Future_3_Model3.nb        Model 3: Shrinking seasons
-├── A_Grizzly_Future_4_Brooks2050.nb    Brooks River in 2050: future scenarios
-└── A_Grizzly_Future_5_Sensitivity.nb   Sensitivity and ensembles
+A_Grizzly_Future.nb                   Full notebook: every model in one file
+Notebooks/
+├── A_Grizzly_Future_Model1.nb        Model 1: Baseline
+├── A_Grizzly_Future_Model2.nb        Model 2: Bears get full
+├── A_Grizzly_Future_Model3.nb        Model 3: Shrinking seasons
+├── A_Grizzly_Future_Brooks2050.nb    Brooks River in 2050: future scenarios
+└── A_Grizzly_Future_Sensitivity.nb   Sensitivity and ensembles
 README.md
 ```
 
-`A_Grizzly_Future.nb` holds everything. The `notebooks/` folder splits the same work into one notebook per part, so each can be opened and run on its own. Each split notebook starts with a Setup section that copies, unchanged, the shared definitions it needs from the full notebook (colours, plot helpers and model functions).
+`A_Grizzly_Future.nb` holds everything. The `Notebooks/` folder splits the same work into one notebook per part, so each can be opened and run on its own. Each split notebook starts with a Setup section (section 1) that copies, unchanged, the shared definitions it needs from the full notebook (colours, plot helpers and model functions), and its sections are numbered from 1.
 
 Sections of the full notebook:
 
